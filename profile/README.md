@@ -2,13 +2,21 @@
 
 <div align="left">
 
-<img src="assets/bloc-solabird.webp" width="170" alt="Bloc-marque SolvaBird">
+<table>
+<tr>
+<td align="left" width="300">
+
+<img src="assets/bloc-solabird.webp" width="220" alt="Bloc-marque SolvaBird">
 
 ### Gouvernement de Solvaria
 
 **Paix, unité, avenir**
 
 *Dépôts officiels des projets numériques du Gouvernement de Solvaria.*
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -39,13 +47,3 @@ Elle permet de centraliser le développement des services gouvernementaux, leur 
 - Mise à disposition des composants et modèles d'interfaces.
 - Centralisation des ressources graphiques officielles.
 - Développement et intégration de nouveaux services gouvernementaux.
-
----
-
-<div align="center">
-
-**GOUVERNEMENT DE SOLVARIA**
-
-*Paix, unité, avenir.*
-
-</div>
