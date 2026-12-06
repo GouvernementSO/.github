@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="300" height="180" align="center" valign="middle">
-      <img src="assets/solvabird.webp" width="85" alt="SolvaBird">
+      <img src="assets/bloc-solabird.webp" width="85" alt="SolvaBird">
     </td>
   </tr>
   <tr>
