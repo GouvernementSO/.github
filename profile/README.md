@@ -1,14 +1,4 @@
- <div align="left">
-<table>
-  <tr>
-    <td width="300" height="300" align="center" valign="middle">
-      <img src="assets/bloc-solabird.webp" width="110" alt="SolvaBird">
-      <h2>Gouvernement de Solvaria</h2>
-      <strong>Paix, unité, avenir</strong>
-    </td>
-  </tr>
-</table>
-</div>
+&#x20;\<table>   \<tr>     \<td width="300" height="190" align="center" valign="middle">       \<img src="assets/bloc-solabird.webp" width="75" alt="SolvaBird">       \<h2>Gouvernement de Solvaria\</h2>       \<strong>Paix, unité, avenir\</strong>     \</td>   \</tr>   \<tr>     \<td height="75" align="center" valign="middle">       \<strong>GOUVERNEMENT DE SOLVARIA\</strong>     \</td>   \</tr> \</table>
 
 *Dépôts officiels des projets numériques du Gouvernement de Solvaria.*
 
