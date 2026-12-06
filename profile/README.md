@@ -1,6 +1,6 @@
 <div align="left">
   <img src="assets/bloc-solabird.webp" width="72" alt="SolvaBird">
-  <h1>GOUVERNEMENT DE SOLVARIA</h1>
+  <p><strong>GOUVERNEMENT DE SOLVARIA</strong></p>
   <em>
     Paix<br>
     Unité<br>
