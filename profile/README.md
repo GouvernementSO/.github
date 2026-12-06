@@ -1,12 +1,20 @@
 <table>
   <tr>
-    <td width="90" valign="middle">
-      <img src="assets/bloc-solabird.webp" width="45" alt="SolvaBird">
+    <td valign="middle">
+      <div align="left">
+        <img src="assets/bloc-solabird.webp" width="45" alt="SolvaBird">
+        <div>
+          <strong><big>GOUVERNEMENT<br>DE SOLVARIA</big></strong>
+        </div>
+        <div>
+          <em>Paix<br>Unité<br>Avenir</em>
+        </div>
+      </div>
     </td>
     <td valign="middle">
-      <strong><big>GOUVERNEMENT<br>DE SOLVARIA</big></strong>
+      <strong>COMPTE OFFICIEL</strong>
       <br>
-      <em>Paix, unité, avenir</em>
+      <sub>Organisation officielle du Gouvernement de Solvaria</sub>
     </td>
   </tr>
 </table>
