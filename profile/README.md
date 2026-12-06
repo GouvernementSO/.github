@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="assets/solvabird.webp" width="72" alt="SolvaBird">
+  <img src="assets/bloc-solabird.webp" width="72" alt="SolvaBird">
   <p>
     <strong>GOUVERNEMENT<br>DE SOLVARIA</strong>
   </p>
