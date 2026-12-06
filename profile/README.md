@@ -3,7 +3,6 @@
   <p>
     <strong>GOUVERNEMENT<br>DE SOLVARIA</strong>
   </p>
-  <em>
     Paix<br>
     Unité<br>
     Avenir
