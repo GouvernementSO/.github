@@ -2,7 +2,7 @@
   <tr>
     <td valign="middle">
       <div align="left">
-        <img src="assets/bloc-solabird.webp" width="45" alt="SolvaBird">
+        <img src="assets/bloc-solabird.webp" width="42" alt="SolvaBird">
         <div>
           <strong><big>GOUVERNEMENT<br>DE SOLVARIA</big></strong>
         </div>
