@@ -1,24 +1,6 @@
-# Gouvernement de Solvaria
-
-<div align="left">
-
-<table>
-<tr>
-<td align="left" width="300">
-
-<img src="assets/bloc-solabird.webp" width="220" alt="Bloc-marque SolvaBird">
-
-### Gouvernement de Solvaria
-
-**Paix, unité, avenir**
+&#x20;\<div align="left"> \<table>   \<tr>     \<td width="300" height="300" align="center" valign="middle">       \<img src="assets/solvabird.webp" width="110" alt="SolvaBird">       \<h2>Gouvernement de Solvaria\</h2>       \<strong>Paix, unité, avenir\</strong>     \</td>   \</tr> \</table> \</div>
 
 *Dépôts officiels des projets numériques du Gouvernement de Solvaria.*
-
-</td>
-</tr>
-</table>
-
-</div>
 
 ---
 
