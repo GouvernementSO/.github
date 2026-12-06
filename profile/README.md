@@ -1,12 +1,15 @@
-<div align="left">
-  <img src="assets/bloc-solabird.webp" width="45" alt="SolvaBird">
-  <div>
-    <strong><big>GOUVERNEMENT<br>DE SOLVARIA</big></strong>
-  </div>
-  <div>
-    <em>Paix<br>Unité<br>Avenir</em>
-  </div>
-</div>
+<table>
+  <tr>
+    <td width="90" valign="middle">
+      <img src="assets/bloc-solabird.webp" width="45" alt="SolvaBird">
+    </td>
+    <td valign="middle">
+      <strong><big>GOUVERNEMENT<br>DE SOLVARIA</big></strong>
+      <br>
+      <em>Paix, unité, avenir</em>
+    </td>
+  </tr>
+</table>
 
 ---
 
