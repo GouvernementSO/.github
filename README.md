@@ -1,5 +1,3 @@
-# Gouvernement de Solvaria
-
 <div align="left">
 
 <img src="assets/bloc-solabird.webp" width="220" alt="Bloc-marque officiel de Solvaria">
