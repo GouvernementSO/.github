@@ -5,7 +5,7 @@
 <table>
 <tr>
 <td width="180" valign="middle">
-<img src=".github/assets/bloc-solabird.webp" width="170" alt="Bloc-marque SolvaBird">
+<img src="assets/bloc-solabird.webp" width="170" alt="Bloc-marque SolvaBird">
 </td>
 <td valign="middle">
 
