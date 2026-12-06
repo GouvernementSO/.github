@@ -1,5 +1,3 @@
-# Gouvernement de Solvaria
-
 <div align="left">
 
 <table>
