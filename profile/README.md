@@ -1,7 +1,7 @@
 <div align="left">
-  <img src="assets/bloc-solabird.webp" width="72" alt="SolvaBird">
+  <img src="assets/solvabird.webp" width="72" alt="SolvaBird">
   <div>
-    <strong>GOUVERNEMENT<br>DE SOLVARIA</strong>
+    <strong><big>GOUVERNEMENT<br>DE SOLVARIA</big></strong>
   </div>
   <div>
     <em>Paix<br>Unité<br>Avenir</em>
