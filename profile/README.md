@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td width="300" height="300" align="center" valign="middle">
-      <img src="assets/solvabird.webp" width="110" alt="SolvaBird">
+      <img src="assets/bloc-solabird.webp" width="110" alt="SolvaBird">
       <h2>Gouvernement de Solvaria</h2>
       <strong>Paix, unité, avenir</strong>
     </td>
