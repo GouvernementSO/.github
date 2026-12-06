@@ -2,20 +2,11 @@
 
 <div align="left">
 
-<table>
-<tr>
-<td width="180" valign="middle">
-<img src="assets/bloc-solabird.webp" width="170" alt="Bloc-marque SolvaBird">
-</td>
-<td valign="middle">
+<img src="assets/bloc-solabird.webp" width="190" alt="Bloc-marque SolvaBird">
 
 # Gouvernement de Solvaria
 
 **Paix, unité, avenir**
-
-</td>
-</tr>
-</table>
 
 *Dépôts officiels des projets numériques du Gouvernement de Solvaria.*
 
